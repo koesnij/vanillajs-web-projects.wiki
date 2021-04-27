@@ -1,4 +1,3 @@
-# Movie Seat Booking
 
 ## 이벤트 버블링
 
