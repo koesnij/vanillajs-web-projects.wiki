@@ -12,4 +12,4 @@
 
 <br>
 
-> https://koesnij.github.io/vanillajs-web-projects/
+> 배포 : https://koesnij.github.io/vanillajs-web-projects/
