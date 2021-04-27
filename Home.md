@@ -5,8 +5,6 @@
 - [Custom Video Player](https://koesnij.github.io/vanillajs-web-projects/CustomVideoPlayer)
 - Exchange Rate
 
-<br>
-
 ---
 
 - [Course Link](https://www.udemy.com/course/web-projects-with-vanilla-javascript/)
