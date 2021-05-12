@@ -69,3 +69,7 @@ console.log(arr2); // [ undefined, undefined, undefined ]
 ### Array.from({ length }) VS new Array(length)
 
 [TIL22 | Brute-force : 소수 찾기](https://koesnij.vercel.app/til22-bruteforce-find-prime-number#888b4756bc0a4feb88656cc2a6e404cf)
+
+<br><br>
+
+https://koesnij.github.io/vanillajs-web-projects/Hangman/
